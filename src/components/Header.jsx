@@ -12,8 +12,8 @@ const Header = () => {
     <header className="header">
       <div className="header-container">
         <a href="index.html" className="logo">
-          <img src="/assets/img/logo-placeholder.svg" alt="IT Solutions Logo" className="logo-img" />
-          <h1 className="site-name">IT Solutions</h1>
+          <img src="/assets/img/ASTRO HITAM.png" alt="ASTRO DIGITAL SOLUTION Logo" className="logo-img" />
+          <h1 className="site-name">ASTRO DIGITAL SOLUTION</h1>
         </a>
 
         <nav className={`navmenu ${isMobileNavOpen ? 'navmenu-open' : ''}`}>

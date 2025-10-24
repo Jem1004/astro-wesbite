@@ -1,0 +1,428 @@
+/* Values Section - Based on captured reference b2685bfc-bfd3-4b17-ba04-35b997a25332 */
+
+/* Main section container */
+#capture_e3gjyy {
+  display: block;
+  position: static;
+  overflow: clip;
+  overflow-x: clip;
+  overflow-y: clip;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 60px 0px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(68, 68, 68);
+  background-color: rgb(255, 255, 255);
+  transition: all;
+}
+
+#capture_e3gjyy:hover {
+  color: rgb(68, 68, 68);
+  background-color: rgb(255, 255, 255);
+  border-color: rgb(68, 68, 68);
+}
+
+/* Section Title */
+#capture_71uh3s {
+  display: block;
+  position: relative;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  width: 100%;
+  height: auto;
+  max-width: 1320px;
+  box-sizing: border-box;
+  margin: 0px auto;
+  padding: 0px 12px 60px;
+  padding-right: 12px;
+  padding-bottom: 60px;
+  padding-left: 12px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: rgb(68, 68, 68);
+  transition: opacity 0.6s ease-in-out, transform 0.6s ease-in-out, -webkit-transform 0.6s ease-in-out;
+}
+
+#capture_71uh3s:hover {
+  color: rgb(68, 68, 68);
+  border-color: rgb(68, 68, 68);
+}
+
+#capture_kwr794 {
+  display: inline-block;
+  position: static;
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+  padding: 8px 20px;
+  padding-top: 8px;
+  padding-right: 20px;
+  padding-bottom: 8px;
+  padding-left: 20px;
+  border-color: rgb(65, 84, 241);
+  border-radius: 50px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 15.6px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgb(65, 84, 241);
+  background-color: color(srgb 0.254902 0.329412 0.945098 / 0.1);
+  transition: all;
+}
+
+#capture_kwr794:hover {
+  color: rgb(65, 84, 241);
+  background-color: color(srgb 0.254902 0.329412 0.945098 / 0.1);
+  border-color: rgb(65, 84, 241);
+}
+
+#capture_kojvaw {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  margin: 10px 0px 0px;
+  margin-top: 10px;
+  border-color: rgb(1, 41, 112);
+  border-radius: 0px;
+  font-family: Nunito, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 48px;
+  text-align: center;
+  color: rgb(1, 41, 112);
+  transition: all;
+}
+
+#capture_kojvaw:hover {
+  color: rgb(1, 41, 112);
+  border-color: rgb(1, 41, 112);
+}
+
+#capture_l4mft {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  border-color: rgb(1, 41, 112);
+  border-radius: 0px;
+  font-family: Nunito, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 48px;
+  text-align: center;
+  color: rgb(1, 41, 112);
+  transition: all;
+}
+
+#capture_l4mft:hover {
+  color: rgb(1, 41, 112);
+  border-color: rgb(1, 41, 112);
+}
+
+/* Container for cards */
+#capture_86tqf7 {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  max-width: 1320px;
+  box-sizing: border-box;
+  margin: 0px auto;
+  padding: 0px 12px;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(68, 68, 68);
+  transition: all;
+}
+
+#capture_86tqf7:hover {
+  color: rgb(68, 68, 68);
+  border-color: rgb(68, 68, 68);
+}
+
+/* Row container */
+#capture_lau9vy {
+  display: flex;
+  position: static;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  margin: -24px -12px 0px;
+  margin-top: -24px;
+  margin-right: -12px;
+  margin-left: -12px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(68, 68, 68);
+  transition: all;
+  flex: 0 1 auto;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex-flow: row wrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+}
+
+#capture_lau9vy:hover {
+  color: rgb(68, 68, 68);
+  border-color: rgb(68, 68, 68);
+}
+
+/* Individual card containers */
+#capture_gw1zez, #capture_s4xqgk, #capture_sk5av4 {
+  display: block;
+  position: static;
+  width: calc(33.333% - 24px);
+  height: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 24px 0px 0px;
+  margin-top: 24px;
+  padding: 0px 12px;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(68, 68, 68);
+  transition: opacity 0.6s ease-in-out 0.1s, transform 0.6s ease-in-out 0.1s, -webkit-transform 0.6s ease-in-out 0.1s;
+  flex: 0 1 auto;
+}
+
+/* Ensure 3 cards per row layout */
+#capture_lau9vy {
+  display: flex;
+  position: static;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  margin: -24px -12px 0px;
+  margin-top: -24px;
+  margin-right: -12px;
+  margin-left: -12px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgb(68, 68, 68);
+  transition: all;
+  flex: 0 1 auto;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex-flow: row wrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+#capture_gw1zez:hover, #capture_s4xqgk:hover, #capture_sk5av4:hover {
+  color: rgb(68, 68, 68);
+  border-color: rgb(68, 68, 68);
+}
+
+/* Card styling */
+#capture_lx5g0w, #capture_oph3pe, #capture_nld3ui {
+  display: flex;
+  position: relative;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  padding: 30px;
+  padding-top: 30px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  padding-left: 30px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 6px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+  border-bottom-left-radius: 6px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: rgb(68, 68, 68);
+  background-color: rgb(255, 255, 255);
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 30px 0px;
+  transition: 0.3s;
+  flex: 0 1 auto;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex-flow: column nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+}
+
+#capture_lx5g0w:hover, #capture_oph3pe:hover, #capture_nld3ui:hover {
+  color: rgb(68, 68, 68);
+  background-color: rgb(255, 255, 255);
+  border-color: rgb(68, 68, 68);
+}
+
+/* Card images */
+#capture_ytplvb, #capture_rrynwi, #capture_4w9vrg {
+  display: block;
+  position: static;
+  overflow: clip;
+  overflow-x: clip;
+  overflow-y: clip;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 30px 50px;
+  padding-top: 30px;
+  padding-right: 50px;
+  padding-bottom: 30px;
+  padding-left: 50px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  vertical-align: middle;
+  color: rgb(68, 68, 68);
+  transform: matrix(1, 0, 0, 1, 0, 0);
+  transition: 0.5s;
+}
+
+#capture_ytplvb:hover, #capture_rrynwi:hover, #capture_4w9vrg:hover {
+  color: rgb(68, 68, 68);
+  border-color: rgb(68, 68, 68);
+}
+
+#capture_ytplvb:active, #capture_rrynwi:active, #capture_4w9vrg:active {
+  transform: matrix(1, 0, 0, 1, 0, 0);
+}
+
+/* Card headings */
+#capture_xkbq4w, #capture_f2q70e, #capture_34jmvm {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  margin: 0px 0px 18px;
+  margin-bottom: 18px;
+  border-color: rgb(1, 41, 112);
+  border-radius: 0px;
+  font-family: Nunito, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28.8px;
+  text-align: center;
+  color: rgb(1, 41, 112);
+  transition: all;
+}
+
+#capture_xkbq4w:hover, #capture_f2q70e:hover, #capture_34jmvm:hover {
+  color: rgb(1, 41, 112);
+  border-color: rgb(1, 41, 112);
+}
+
+/* Card descriptions */
+#capture_fariyn, #capture_z4te9i, #capture_ky3yo5 {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  margin: 0px 0px 16px;
+  margin-bottom: 16px;
+  border-color: rgb(68, 68, 68);
+  border-radius: 0px;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: rgb(68, 68, 68);
+  transition: all;
+}
+
+#capture_fariyn:hover, #capture_z4te9i:hover, #capture_ky3yo5:hover {
+  color: rgb(68, 68, 68);
+  border-color: rgb(68, 68, 68);
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  #capture_lau9vy {
+    flex-direction: column;
+    gap: 24px;
+    margin: 0;
+  }
+
+  #capture_gw1zez, #capture_s4xqgk, #capture_sk5av4 {
+    width: 100%;
+    margin: 0;
+    padding: 0 0 24px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  #capture_gw1zez, #capture_s4xqgk, #capture_sk5av4 {
+    width: calc(33.333% - 16px);
+  }
+}
+
+@media (max-width: 768px) {
+  #capture_e3gjyy {
+    padding: 40px 0;
+  }
+
+  #capture_71uh3s {
+    padding-bottom: 40px;
+  }
+
+  #capture_kojvaw {
+    font-size: 28px;
+    line-height: 42px;
+  }
+
+  #capture_lx5g0w, #capture_oph3pe, #capture_nld3ui {
+    padding: 20px;
+  }
+
+  #capture_ytplvb, #capture_rrynwi, #capture_4w9vrg {
+    padding: 20px 30px;
+  }
+}
