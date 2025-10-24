@@ -1,0 +1,272 @@
+/* Header Component Styles - Blends with hero section background */
+.header {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 997;
+  width: 100%;
+  padding: 20px 0;
+  background-color: transparent;
+  background-image: url("https://www.itsolutions.id/assets/img/hero-bg.png");
+  background-repeat: no-repeat;
+  background-position: 50% 0%;
+  background-size: cover;
+  transition: all 0.5s ease;
+  font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: #444;
+}
+
+.header-container {
+  display: flex;
+  position: relative;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo Styles */
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #4154f1;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.logo:hover {
+  color: #4154f1;
+  transform: translateY(-2px);
+}
+
+.logo-img {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+
+.site-name {
+  display: block;
+  font-family: 'Nunito', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #012970;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+/* Navigation Menu */
+.navmenu {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.nav-item {
+  position: relative;
+  display: list-item;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 18px 12px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22.5px;
+  text-decoration: none;
+  color: #012970;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #4154f1;
+  background-color: rgba(65, 84, 241, 0.05);
+}
+
+.nav-link.active {
+  color: #4154f1;
+  font-weight: 600;
+}
+
+/* Mobile Navigation Toggle */
+.mobile-nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  color: #444;
+  font-size: 24px;
+  transition: all 0.3s ease;
+  font-style: italic;
+}
+
+.mobile-nav-toggle:hover {
+  color: #4154f1;
+}
+
+.mobile-nav-toggle i::before {
+  content: "📋";
+  font-family: bootstrap-icons;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .header-container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 0;
+    background-color: transparent;
+    background-image: url("https://www.itsolutions.id/assets/img/hero-bg.png");
+    background-repeat: no-repeat;
+    background-position: 50% 0%;
+    background-size: cover;
+  }
+
+  .header-container {
+    padding: 0 15px;
+  }
+
+  .logo-img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .site-name {
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .mobile-nav-toggle {
+    display: block;
+    position: relative;
+    z-index: 1000;
+  }
+
+  .navmenu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: -2px 0 15px rgba(0, 0, 0, 0.1);
+    transition: right 0.3s ease;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 80px 20px 20px;
+    overflow-y: auto;
+  }
+
+  .navmenu.navmenu-open {
+    right: 0;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0;
+  }
+
+  .nav-item {
+    width: 100%;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 15px 20px;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-link:hover {
+    background-color: rgba(65, 84, 241, 0.08);
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: 0 10px;
+  }
+
+  .site-name {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .navmenu {
+    width: 280px;
+  }
+
+  .logo-img {
+    width: 28px;
+    height: 28px;
+    margin-right: 6px;
+  }
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Add overlay when mobile menu is open */
+@media (max-width: 768px) {
+  .navmenu.navmenu-open::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+  }
+}
+
+/* Accessibility improvements */
+.nav-link:focus,
+.mobile-nav-toggle:focus {
+  outline: 2px solid #4154f1;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
