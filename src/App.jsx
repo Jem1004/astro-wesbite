@@ -2,6 +2,8 @@ import React from 'react';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
 import ValuesSection from './components/ValuesSection';
+import StatsSection from './components/StatsSection';
+import FeaturesSection from './components/FeaturesSection';
 
 function App() {
   return (
@@ -11,6 +13,8 @@ function App() {
       <main className="main-content">
         <HeroSection />
         <ValuesSection />
+        <StatsSection />
+        <FeaturesSection />
 
         <section id="services" className="services-section">
           <div className="container">

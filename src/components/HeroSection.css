@@ -19,7 +19,7 @@
   overflow: hidden;
 }
 
-.container {
+.hero-section .container {
   display: block;
   position: static;
   width: 1320px;
@@ -663,7 +663,7 @@
     padding: 40px 0 30px;
   }
 
-  .container {
+  .hero-section .container {
     padding: 0 10px;
   }
 
